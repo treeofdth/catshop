@@ -1,0 +1,31 @@
+C:\xampp\htdocs\CatShop\
+├── config\
+│   └── database.php
+├── includes\
+│   └── functions.php
+├── templates\
+│   ├── header.php
+│   └── footer.php
+├── css\
+│   └── style.css
+├── js\
+│   └── main.js
+├── images\
+│   ├── худи.jpg
+│   ├── футболка.jpg
+│   ├── свитер.jpg
+│   ├── водолазка.jpg
+│   ├── кеды.jpg
+│   ├── рюкзак.jpg
+│   ├── духи.jpg
+│   ├── очки.jpg
+│   └── default.jpg
+├── index.php
+├── catalog.php
+├── cart.php
+├── profile.php
+├── about.php
+├── login.php
+├── register.php
+├── logout.php
+└── database.sql
